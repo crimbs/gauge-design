@@ -2,6 +2,8 @@
 
 Christian L. Hines · The Alan Turing Institute · DynaFront 2, NeurIPS 2026
 
+[arXiv:2612.26990](https://arxiv.org/abs/2612.26990) · [PDF](https://arxiv.org/pdf/2612.26990)
+
 Two velocity fields can produce the same distribution at every instant
 yet give different results after eight Euler steps.
 
@@ -38,7 +40,11 @@ original field, 0.04013 with rescaling and 0.00000790 with the tuned gauge.
   author = {Hines, Christian L.},
   title = {Gauge Freedom as a Numerical Design Variable in Generative Dynamics},
   booktitle = {DynaFront 2 Workshop at NeurIPS},
-  year = {2026}
+  year = {2026},
+  eprint = {2612.26990},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url = {https://arxiv.org/abs/2612.26990}
 }
 ```
 
